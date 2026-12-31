@@ -18,7 +18,7 @@ module ApplianceCost
   # appliance running.
   #
   # ```
-  # ApplianceCost.energy_kwh(2000, 1.5)                # => 3.0
+  # ApplianceCost.energy_kwh(2000, 1.5)                 # => 3.0
   # ApplianceCost.energy_kwh(1000, 10, 40, quantity: 2) # => 8.0
   # ```
   def energy_kwh(watts : Number, hours : Number, duty_percent : Number = 100, quantity : Int = 1) : Float64
